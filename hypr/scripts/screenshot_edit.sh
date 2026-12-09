@@ -1,3 +1,6 @@
 #!/usr/bin/bash
 
-grim -g "$(slurp -d)" - | satty -f -
+geometry="$(slurp -d)" || exit 0
+[ -n "$geometry" ] || exit 0
+
+grim -g "$geometry" - | satty -f -

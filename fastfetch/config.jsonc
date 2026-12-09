@@ -191,7 +191,8 @@
       "type": "gpu",
       "keyIcon": "  󰾲 ",
       "driverSpecific": false,
-      "detectionMethod": "pci",
+      "detectionMethod": "vulkan",
+      "format": "{name} ({type}) - {shared-total}",
       "temp": false,
       "hideType": "none",
       "percent": {

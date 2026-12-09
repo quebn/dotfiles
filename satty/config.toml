@@ -4,7 +4,7 @@ fullscreen = false
 # Exit directly after copy/save action
 early-exit = true
 # Draw corners of rectangles round if the value is greater than 0 (0 disables rounded corners)
-corner-roundness = 0
+# corner-roundness = 0
 # Select the tool on startup [possible values: pointer, crop, line, arrow, rectangle, text, marker, blur, brush]
 initial-tool = "pointer"
 # Configure the command to be called on copy, for example `wl-copy`
@@ -34,7 +34,7 @@ actions-on-enter = ["save-to-file", "exit"]
 actions-on-escape = ["save-to-clipboard", "save-to-file", "exit"]
 # Action to perform when the Enter key is pressed [possible values: save-to-clipboard, save-to-file]
 # Deprecated: use actions-on-enter instead
-action-on-enter = "save-to-file"
+# action-on-enter = "save-to-file"
 # Right click to copy
 # Deprecated: use actions-on-right-click instead
 right-click-copy = false

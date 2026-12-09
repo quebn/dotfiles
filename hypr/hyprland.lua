@@ -14,7 +14,8 @@ hl.monitor({
     output   = hdmis[1],
     position = "auto",
     mode     = "preferred",
-    scale    = "1",
+    scale    = 1,
+    -- scale    = "1.6", -- LAB D
 })
 
 -- 1920x1200
@@ -414,6 +415,17 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name = "Luciole",
+    match = {
+        class = "^(dev.noctalia.luciole)$",
+    },
+    float  = true,
+    center = true,
+    size   = { "(monitor_w*0.5)", "(monitor_h*0.6)"},
+})
+
+
+hl.window_rule({
     name = "Viber",
     match = {
         title = "^(ViberPC)$",
@@ -494,14 +506,12 @@ hl.window_rule({
 hl.window_rule({
     name = "Blender File View",
     match = {
-        title = "^(Blender File View)$"
+        class = "^(blender)",
+        -- title = "^(Blender File View)$",
     },
-    -- fullscreen = true,
-    size  = {"(monitor_w*0.5)", "(monitor_h*0.5)"},
-    -- workspace = "special",
+    persistent_size = true,
+    center = true,
 })
-
-
 
 hl.window_rule({
     name = "Steam Floating",

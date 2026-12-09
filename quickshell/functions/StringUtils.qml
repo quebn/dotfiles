@@ -196,7 +196,10 @@ Singleton {
         title = title.replace(/^ *「[^」]*」/, ""); // OP/ED thingie
         title = title.replace(/^ *『[^』]*』/, ""); // OP/ED thingie
 
-        return title.trim();
+        // Collapse all whitespace runs. Some sources (x.com posts, for example)
+        // put an entire caption with newlines into the title, which would
+        // otherwise blow up single-line displays like the bar.
+        return title.replace(/\s+/g, " ").trim();
     }
 
     function friendlyTimeForSeconds(seconds) {

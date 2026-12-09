@@ -78,6 +78,7 @@ Item {
             horizontalAlignment: Text.AlignHCenter
             font.pixelSize: Appearance.font.pixelSize.small
             elide: Text.ElideRight // Truncates the text on the right
+            maximumLineCount: 1 // Never let a multiline title break the bar
             color: mainColor
             text: `${cleanedTitle}${trackedPlayer?.trackArtist ? ' • ' + trackedPlayer.trackArtist : ''}`
         }

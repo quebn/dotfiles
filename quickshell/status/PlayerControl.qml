@@ -217,6 +217,7 @@ Item { // Player instance
                     font.pixelSize: Appearance.font.pixelSize.large
                     color: blendedColors.colOnLayer0
                     elide: Text.ElideRight
+                    maximumLineCount: 1
                     text: StringUtils.cleanMusicTitle(playerController.player?.trackTitle) || "Untitled"
                 }
                 StyledText {

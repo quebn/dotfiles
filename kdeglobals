@@ -1,3 +1,6 @@
+[KDE]
+IconTheme=RoséPine
+
 [KFileDialog Settings]
 Allow Expansion=false
 Automatically select filename extension=true

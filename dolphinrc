@@ -1,0 +1,13 @@
+[General]
+Version=202
+ViewPropsTimestamp=2026,11,20,23,0,10.328
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow][Toolbar mainToolBar]
+ToolButtonStyle=IconOnly
+
+[UiSettings]
+ColorScheme=BreezeDark

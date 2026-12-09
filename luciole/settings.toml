@@ -1,0 +1,13 @@
+schema_version = 1
+
+[browser]
+background_opacity = 0.9
+chooser_list_icon_size = 16
+chooser_view_mode = "list"
+color_scheme = "dark"
+grid_icon_size = 96
+show_hidden = false
+show_preview = false
+show_sidebar = true
+sidebar_width = 185
+view_mode = "grid"

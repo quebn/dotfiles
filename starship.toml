@@ -88,6 +88,15 @@ disabled = true
 [odin]
 disabled = true
 
+[kotlin]
+disabled = true
+
+[gradle]
+disabled = true
+
+[dart]
+disabled = true
+
 [custom.python]
 command = "printf '%s %s'\"$(python --version | sed 's/Python /v/')\" \"$(basename \"$VIRTUAL_ENV\")\""
 when = "test -n \"$VIRTUAL_ENV\""
